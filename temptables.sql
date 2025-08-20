@@ -1,0 +1,18 @@
+-- Temp Tables
+
+create temporary table temp_table
+( first_name varchar (50),
+last_name varchar(50),
+favourite_movie varchar(100)
+);
+
+select * from temp_table;
+
+insert into temp_table (first_name, last_name, favourite_movie)
+values
+('w','x','y');
+
+select * from salaryover50k;
+
+create temporary table salaryover50k
+select * from employee_salary where salary>50000;
